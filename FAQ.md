@@ -6,7 +6,7 @@ The purpose of WPS is to encourage users to use strong WPA passwords while makin
 
 - WPS or WSC?
 
-WPS stands for Wireless Protected Setup and it's the original name, WSC for Wireless Simple Configuration and it's the name of the protocol since version 2. On Windows it's implemented under the Windows Connect Now (WNC) method.
+WPS stands for Wireless Protected Setup and it's the original name, WSC for Wireless Simple Configuration and it's the name of the protocol since version 2. On Windows it's implemented under the Windows Connect Now (WCN) method.
 
 - Whats **pixiewps** for?
 
