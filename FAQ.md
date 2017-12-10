@@ -1,5 +1,3 @@
-## FAQ:
-
 - What's **WPS**? Why is needed if we have WPA?
 
 WPA is the protocol used to secure wireless traffic between the wireless base station and clients. WPS is a sort of key management protocol. It's used to send the network configuration, including the WPA passphrase, to the clients, and vice-versa, it's used to configure an existing network from a client. In case of in-band communication (i.e. wireless), this is done with message 7 and 8 of the protocol, respectively.
