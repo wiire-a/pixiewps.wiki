@@ -34,7 +34,7 @@ If you want to go in depth of all the possible configurations, methods and nuanc
 
 - What methods are supported?
 
-Every method that involves the use of a 8-digit numeric PIN, provided all the correct data is supplied. These are: _label_, _push-button_ and _display_. Note that the display method allows for a 4-digit numeric PIN to be used, but since the specification require these types of PINs to be used only once, it would be useless to support them in pixiewps anyway.
+Every method that involves the use of a 8-digit numeric PIN, provided all the correct data is supplied. These are: _label_, _push-button_ and _display_. Note that the display method allows for a 4-digit numeric PIN to be used, but since the specification requires these types of PINs to be used only once, it would be useless to support them in pixiewps anyway.
 
 - Label and user-specified PINs
 
